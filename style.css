@@ -1,0 +1,147 @@
+@charset "UTF-8";
+@font-face {
+    font-family: "idroid";
+    src: url(fontes/idroid.otf);
+}
+
+body {
+    margin: 0;
+    background-color: #84E1AD;
+}
+main {
+    background-color: white;
+    padding: 10px;
+    margin: auto;
+    min-width: 320px;
+    max-width: 800px;
+    margin: auto;
+    display: block;
+    border-radius: 0px 0px 15px 15px;
+    box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.5);
+}
+main img {
+    width: 100%;
+}
+main img.pequena {
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+header {
+    background-image: linear-gradient(to bottom, #3ad07e 40%, #057535);
+    padding: 40px;
+    margin: 0%;
+    position: relative;
+}
+#principal {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    margin-bottom: 1px;
+    margin-top: 1px;
+    text-shadow: 1px 2px 2px rgba(0, 0, 0, 0.438);
+
+}
+#desc {
+    text-align: center;
+    font-size: medium;
+    color: white;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.438);
+
+}
+p {
+    font-family: Arial, Helvetica, sans-serif, Helvetica, sans-serif;
+    text-indent: 20px;
+    margin-left: 15px;
+    margin-right: 15px;
+    text-align: justify;
+}
+nav{
+    position: absolute;
+    bottom: 0;
+    left: 0;   
+    margin: 10px;
+}
+nav > a {
+    text-align: left;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 6px;
+ 
+}
+nav > a:hover {
+    background-color: #84E1AD;
+    color: #1A5C38;
+    border-radius: 5px;
+    transition: .4s;
+}
+.topicos {
+    color:rgb(12, 97, 12);
+    background-image:linear-gradient(to right, #DCF3E6, white);
+    padding-left: 10px;
+    font-family: idroid;
+    font-size: x-large;
+    margin: 15px;
+}
+
+#topsecundario {
+    color:rgb(12, 97, 12);
+    padding-left: 10px;
+    font-family: idroid;
+    margin: 15px;
+}
+ .mascotelink {
+    color: #057535;
+    text-decoration: none;
+ }
+
+.robozin {
+    display: block;
+    margin: auto;
+}
+
+.irina {
+    display: block;
+    margin: auto;
+ }
+ #droidzin {
+    display: block;
+    margin: auto;
+ }
+
+#video {
+    display: block;
+    margin: auto;
+}
+
+footer {
+    background-color: #1A5C38;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 8px;
+    margin-top: 10px;
+    text-align: center;
+}
+#extra {
+    background-color: #C5EBD6;
+    border-radius: 15px 15px 15px 15px;
+    padding-bottom: 10px;
+}
+
+#hinferior {
+    color: white;
+    background-color: #2FA866;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 2px;
+    margin-top: 15px;
+    text-indent: 15px;
+    border-radius: 15px 15px 0px 0px;
+}
+#lista-android {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  columns: 2;   /* cria duas colunas */
+  text-align: center;
+}
